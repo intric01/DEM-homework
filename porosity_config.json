@@ -1,0 +1,245 @@
+{
+  "description": "Original complete CSV inputs for porosity-only calculation; units m in raw data, um in metadata.",
+  "runs": [
+    {
+      "run": "lotA",
+      "states": [
+        {
+          "stage": "fill",
+          "target_MPa": null,
+          "source_file": "1. lotA (mono)/fill_stress.csv",
+          "source_sha256": "c1f83a92524c86a7c3fe77f27bf564bfa06ed9bbdcceb155fda98a31189d8f23",
+          "L_um": 20.0
+        },
+        {
+          "stage": "100",
+          "target_MPa": 100,
+          "source_file": "1. lotA (mono)/100Mpa_hold_stress.csv",
+          "source_sha256": "aaaa3641987440f37d9b9e2705db02665925de6aa195607788c7d92d2b72629c",
+          "L_um": 20.0
+        },
+        {
+          "stage": "200",
+          "target_MPa": 200,
+          "source_file": "1. lotA (mono)/200Mpa_hold_stress.csv",
+          "source_sha256": "f497083688d30ae1671df1b25efe8efa24451b74bfc19d8e1033fd199b37fe60",
+          "L_um": 20.0
+        },
+        {
+          "stage": "300",
+          "target_MPa": 300,
+          "source_file": "1. lotA (mono)/300Mpa_hold_stress.csv",
+          "source_sha256": "0794f5660e84e61804b7831ecc87530b0cd0185d7cadcc8f4a970ad91afae158",
+          "L_um": 20.0
+        },
+        {
+          "stage": "400",
+          "target_MPa": 400,
+          "source_file": "1. lotA (mono)/400Mpa_hold_stress.csv",
+          "source_sha256": "fbcd567eeff8e0707fc629228f0ec99a4aaeb799b706f0ee79102dc3fe44b2a9",
+          "L_um": 20.0
+        }
+      ]
+    },
+    {
+      "run": "gsd1p2",
+      "states": [
+        {
+          "stage": "fill",
+          "target_MPa": null,
+          "source_file": "4. gsd1p2/fill_stress.csv",
+          "source_sha256": "d650d4b9acf2cbe3dd64db04a487e7c20dad70a1f03651d09d0176c33db5da1d",
+          "L_um": 20.0
+        },
+        {
+          "stage": "100",
+          "target_MPa": 100,
+          "source_file": "4. gsd1p2/100Mpa_hold_stress.csv",
+          "source_sha256": "8325b50d4daae91ea6a09c76eae698b541b0ab1955d700dadb98f50a8a015305",
+          "L_um": 20.0
+        },
+        {
+          "stage": "200",
+          "target_MPa": 200,
+          "source_file": "4. gsd1p2/200Mpa_hold_stress.csv",
+          "source_sha256": "f15d0cf0906ee156202497eb0c8a747156ef8ba14a5c9d650fdb224e350ad9f7",
+          "L_um": 20.0
+        },
+        {
+          "stage": "300",
+          "target_MPa": 300,
+          "source_file": "4. gsd1p2/300Mpa_hold_stress.csv",
+          "source_sha256": "81c34a7a33e677dd317577e61b4102bb0c8a2ddf6057821e487a5ecef28e9522",
+          "L_um": 20.0
+        },
+        {
+          "stage": "400",
+          "target_MPa": 400,
+          "source_file": "4. gsd1p2/400Mpa_hold_stress.csv",
+          "source_sha256": "9f1cb5abc330ff2ccf9f90c1a28efa9164b204901f06ea8e7e80da701b57e652",
+          "L_um": 20.0
+        }
+      ]
+    },
+    {
+      "run": "lotC",
+      "states": [
+        {
+          "stage": "fill",
+          "target_MPa": null,
+          "source_file": "3. lotC/fill_stress.csv",
+          "source_sha256": "a93e6ac8f5de2bfc90f6fdd827cb352f88fa15738cae7d186fbda198a5fbd39f",
+          "L_um": 20.0
+        },
+        {
+          "stage": "100",
+          "target_MPa": 100,
+          "source_file": "3. lotC/100Mpa_hold_stress.csv",
+          "source_sha256": "947f092f94968703a7b3f981b33e325c5ecab605acf41a44794912cca803441d",
+          "L_um": 20.0
+        },
+        {
+          "stage": "200",
+          "target_MPa": 200,
+          "source_file": "3. lotC/200Mpa_hold_stress.csv",
+          "source_sha256": "b7b443a6a1476a943b312599bd776979dd41ed87f91a1bc926e8dedcafb6295a",
+          "L_um": 20.0
+        },
+        {
+          "stage": "300",
+          "target_MPa": 300,
+          "source_file": "3. lotC/300Mpa_hold_stress.csv",
+          "source_sha256": "d552dda5a194db1d32456e7787d7930aac6cab13db71006df0da5017d578f2a8",
+          "L_um": 20.0
+        },
+        {
+          "stage": "400",
+          "target_MPa": 400,
+          "source_file": "3. lotC/400Mpa_hold_stress.csv",
+          "source_sha256": "b1cbab3fc056d798bbde85a048dca73c43eb8615ccffe2a6a439eaa6b1c557bb",
+          "L_um": 20.0
+        }
+      ]
+    },
+    {
+      "run": "gsd1p78",
+      "states": [
+        {
+          "stage": "fill",
+          "target_MPa": null,
+          "source_file": "5. gsd1p78/fill_stress.csv",
+          "source_sha256": "739e1f24657c8738e70069fb9a5aff767fb51488b06f77e6bce11167d679d437",
+          "L_um": 20.0
+        },
+        {
+          "stage": "100",
+          "target_MPa": 100,
+          "source_file": "5. gsd1p78/100Mpa_hold_stress.csv",
+          "source_sha256": "fb5da54e5ba76b8dcb0b8da09c1bf28e31b519b3bbd2ac864536c5bcab74781e",
+          "L_um": 20.0
+        },
+        {
+          "stage": "200",
+          "target_MPa": 200,
+          "source_file": "5. gsd1p78/200Mpa_hold_stress.csv",
+          "source_sha256": "830d5b08fd2ef32c49c6db44adbe7cb38fbd06959a76d64f0455a2a3014a0b9b",
+          "L_um": 20.0
+        },
+        {
+          "stage": "300",
+          "target_MPa": 300,
+          "source_file": "5. gsd1p78/300Mpa_hold_stress.csv",
+          "source_sha256": "7c5faa7421d3b2b89d3721c46e4d7599a836f16bf51ac856b2034b37d27f7ece",
+          "L_um": 20.0
+        },
+        {
+          "stage": "400",
+          "target_MPa": 400,
+          "source_file": "5. gsd1p78/400Mpa_hold_stress.csv",
+          "source_sha256": "8dc31969815b891175fd871f837671a18bb1bfff58d675e1058a7c5e6ab4fed8",
+          "L_um": 20.0
+        }
+      ]
+    },
+    {
+      "run": "lotB",
+      "states": [
+        {
+          "stage": "fill",
+          "target_MPa": null,
+          "source_file": "2. lotB/fill_stress.csv",
+          "source_sha256": "4eccecc177b00f06a8a53a4b039bdd57bbf1ed504e915c26c3c3eec4dec12b5a",
+          "L_um": 20.0
+        },
+        {
+          "stage": "100",
+          "target_MPa": 100,
+          "source_file": "2. lotB/100Mpa_hold_stress.csv",
+          "source_sha256": "53675111a2dcfe0e22745324406d9ffa48ae85a676b86d0e66f5be5f3c9b5290",
+          "L_um": 20.0
+        },
+        {
+          "stage": "200",
+          "target_MPa": 200,
+          "source_file": "2. lotB/200Mpa_hold_stress.csv",
+          "source_sha256": "afd40dd16a113737104d5aa57b3c8d0274d213ffda879922d0797435b3523a23",
+          "L_um": 20.0
+        },
+        {
+          "stage": "300",
+          "target_MPa": 300,
+          "source_file": "2. lotB/300Mpa_hold_stress.csv",
+          "source_sha256": "936b45b23a0e789df2989e83837843b60f4d3fb9ce3089b86a895a25a8acde06",
+          "L_um": 20.0
+        },
+        {
+          "stage": "400",
+          "target_MPa": 400,
+          "source_file": "2. lotB/400Mpa_hold_stress.csv",
+          "source_sha256": "35d9b1fcb2d028d4f77016f323f3a0beb594e36172ebbc257a1fa53821392e0c",
+          "L_um": 20.0
+        }
+      ]
+    },
+    {
+      "run": "gsd3p0",
+      "states": [
+        {
+          "stage": "fill",
+          "target_MPa": null,
+          "source_file": "6. gsd3p0/fill_stress.csv",
+          "source_sha256": "007f3e3c58f576064a5f89aad4a5ef4314039ed3e13126965f6962d6e952393e",
+          "L_um": 29.999999999999996
+        },
+        {
+          "stage": "100",
+          "target_MPa": 100,
+          "source_file": "6. gsd3p0/100Mpa_hold_stress.csv",
+          "source_sha256": "1e6b943e948904e06918aa77512441e1a3692fcf5cc5fa152b5e11f5b88e4005",
+          "L_um": 29.999999999999996
+        },
+        {
+          "stage": "200",
+          "target_MPa": 200,
+          "source_file": "6. gsd3p0/200Mpa_hold_stress.csv",
+          "source_sha256": "217b9c8c716b357c1bd1483e5933d052e27bc7acad7c8416c712d5cef234aac1",
+          "L_um": 29.999999999999996
+        },
+        {
+          "stage": "300",
+          "target_MPa": 300,
+          "source_file": "6. gsd3p0/300Mpa_hold_stress.csv",
+          "source_sha256": "c5f67b63f8378cb9d91762e6bbfdbc16c658e92475e5189f7ddd7f8cc97803a3",
+          "L_um": 29.999999999999996
+        },
+        {
+          "stage": "400",
+          "target_MPa": 400,
+          "source_file": "6. gsd3p0/400Mpa_hold_stress.csv",
+          "source_sha256": "b83dbf1ae535d41bae15acfe0152aeba4611c83bbe687e9fe5514bcc63eb68e8",
+          "L_um": 29.999999999999996
+        }
+      ]
+    }
+  ]
+}
